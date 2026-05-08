@@ -24,3 +24,4 @@ venv.bak/
 # IDEs
 .vscode/
 .idea/
+inventory.db
